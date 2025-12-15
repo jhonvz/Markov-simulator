@@ -1,0 +1,1430 @@
+[2025-10-24 11:46:53] INFO in app: ============================================================
+[2025-10-24 11:46:53] INFO in app: Aplicación iniciada
+[2025-10-24 11:46:53] INFO in app: ============================================================
+[2025-10-24 11:46:54] INFO in app: ============================================================
+[2025-10-24 11:46:54] INFO in app: Aplicación iniciada
+[2025-10-24 11:46:54] INFO in app: ============================================================
+[2025-10-24 11:50:47] INFO in app: Nueva petición: POST /calcular
+[2025-10-24 11:50:47] DEBUG in app: Headers: {'Content-Type': 'text/plain', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': 'e68dcc97-3009-4450-96b1-1489b370eddd', 'Host': 'localhost:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '120'}
+[2025-10-24 11:50:47] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-24 11:50:47] ERROR in app: Error inesperado: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+Traceback (most recent call last):
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 89, in calcular
+    data = request.json
+           ^^^^^^^^^^^^
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\Lib\site-packages\werkzeug\wrappers\request.py", line 560, in json
+    return self.get_json()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\Lib\site-packages\werkzeug\wrappers\request.py", line 604, in get_json
+    return self.on_json_loading_failed(None)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\Lib\site-packages\flask\wrappers.py", line 214, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\Lib\site-packages\werkzeug\wrappers\request.py", line 647, in on_json_loading_failed
+    raise UnsupportedMediaType(
+    ...<2 lines>...
+    )
+werkzeug.exceptions.UnsupportedMediaType: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+[2025-10-24 11:50:47] INFO in app: Respuesta: 500
+[2025-10-24 11:51:00] INFO in app: Nueva petición: POST /calcular
+[2025-10-24 11:51:00] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '0054e381-b441-4049-be06-22e18bfbdf13', 'Host': 'localhost:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '120'}
+[2025-10-24 11:51:00] DEBUG in app: Body JSON: {'matrix_p': [[0.7, 0.2, 0.1], [0.3, 0.4, 0.3], [0.4, 0.3, 0.3]], 'vector_v': [1, 0, 0], 'steps': 3}
+[2025-10-24 11:51:00] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-24 11:51:00] DEBUG in app: Datos recibidos: {'matrix_p': [[0.7, 0.2, 0.1], [0.3, 0.4, 0.3], [0.4, 0.3, 0.3]], 'vector_v': [1, 0, 0], 'steps': 3}
+[2025-10-24 11:51:00] INFO in app: Matriz P dimensiones: (3, 3)
+[2025-10-24 11:51:00] INFO in app: Vector V dimensiones: (3, 1)
+[2025-10-24 11:51:00] INFO in app: Número de pasos: 3
+[2025-10-24 11:51:00] DEBUG in app: Matriz P:
+[[0.7 0.2 0.1]
+ [0.3 0.4 0.3]
+ [0.4 0.3 0.3]]
+[2025-10-24 11:51:00] DEBUG in app: Vector V:
+[[1.]
+ [0.]
+ [0.]]
+[2025-10-24 11:51:00] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-24 11:51:00] DEBUG in app: Estado inicial:
+[[1.]
+ [0.]
+ [0.]]
+[2025-10-24 11:51:00] INFO in app: --- Paso 1/3 ---
+[2025-10-24 11:51:00] DEBUG in app: Resultado paso 1:
+[[0.7]
+ [0.3]
+ [0.4]]
+[2025-10-24 11:51:00] INFO in app: --- Paso 2/3 ---
+[2025-10-24 11:51:00] DEBUG in app: Resultado paso 2:
+[[0.59]
+ [0.45]
+ [0.49]]
+[2025-10-24 11:51:00] INFO in app: --- Paso 3/3 ---
+[2025-10-24 11:51:00] DEBUG in app: Resultado paso 3:
+[[0.552]
+ [0.504]
+ [0.518]]
+[2025-10-24 11:51:00] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [[0.552], [0.504], [0.518]], 'intermediate_steps': [{'step': 1, 'result': [[0.7], [0.3], [0.4]]}, {'step': 2, 'result': [[0.59], [0.44999999999999996], [0.49]]}, {'step': 3, 'result': [[0.552], [0.504], [0.518]]}], 'total_steps': 3, 'input_dimensions': {'matrix_p': [3, 3], 'vector_v': [3, 1]}}
+[2025-10-24 11:51:00] INFO in app: Respuesta: 200
+[2025-10-24 11:52:22] INFO in app: ============================================================
+[2025-10-24 11:52:22] INFO in app: Aplicación iniciada
+[2025-10-24 11:52:22] INFO in app: ============================================================
+[2025-10-24 11:52:26] INFO in app: ============================================================
+[2025-10-24 11:52:26] INFO in app: Aplicación iniciada
+[2025-10-24 11:52:26] INFO in app: ============================================================
+[2025-10-24 11:52:28] INFO in app: ============================================================
+[2025-10-24 11:52:28] INFO in app: Aplicación iniciada
+[2025-10-24 11:52:28] INFO in app: ============================================================
+[2025-10-24 11:52:49] INFO in app: ============================================================
+[2025-10-24 11:52:49] INFO in app: Aplicación iniciada
+[2025-10-24 11:52:49] INFO in app: ============================================================
+[2025-10-24 11:57:00] INFO in app: Nueva petición: POST /calcular
+[2025-10-24 11:57:00] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '6e05a02a-ed09-4cd9-b713-f0ab196ba030', 'Host': 'localhost:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '121'}
+[2025-10-24 11:57:00] DEBUG in app: Body JSON: {'matrix_p': [[0.7, 0.2, 0.1], [0.3, 0.4, 0.3], [0.4, 0.3, 0.3]], 'vector_v': [1, 0, 0], 'steps': 10}
+[2025-10-24 11:57:00] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-24 11:57:00] DEBUG in app: Datos recibidos: {'matrix_p': [[0.7, 0.2, 0.1], [0.3, 0.4, 0.3], [0.4, 0.3, 0.3]], 'vector_v': [1, 0, 0], 'steps': 10}
+[2025-10-24 11:57:00] INFO in app: Matriz P dimensiones: (3, 3)
+[2025-10-24 11:57:00] INFO in app: Vector V dimensiones: (3, 1)
+[2025-10-24 11:57:00] INFO in app: Número de pasos: 10
+[2025-10-24 11:57:00] DEBUG in app: Matriz P:
+[[0.7 0.2 0.1]
+ [0.3 0.4 0.3]
+ [0.4 0.3 0.3]]
+[2025-10-24 11:57:00] DEBUG in app: Vector V:
+[[1.]
+ [0.]
+ [0.]]
+[2025-10-24 11:57:00] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-24 11:57:00] DEBUG in app: Estado inicial:
+[[1.]
+ [0.]
+ [0.]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 1/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 1:
+[[0.7]
+ [0.3]
+ [0.4]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 2/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 2:
+[[0.59]
+ [0.45]
+ [0.49]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 3/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 3:
+[[0.552]
+ [0.504]
+ [0.518]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 4/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 4:
+[[0.539 ]
+ [0.5226]
+ [0.5274]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 5/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 5:
+[[0.53456]
+ [0.52896]
+ [0.5306 ]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 6/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 6:
+[[0.533044]
+ [0.531132]
+ [0.531692]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 7/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 7:
+[[0.5325264]
+ [0.5318736]
+ [0.5320648]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 8/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 8:
+[[0.53234968]
+ [0.5321268 ]
+ [0.53219208]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 9/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 9:
+[[0.53228934]
+ [0.53221325]
+ [0.53223554]]
+[2025-10-24 11:57:00] INFO in app: --- Paso 10/10 ---
+[2025-10-24 11:57:00] DEBUG in app: Resultado paso 10:
+[[0.53226874]
+ [0.53224276]
+ [0.53225037]]
+[2025-10-24 11:57:00] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [[0.532268744], [0.5322427632000001], [0.5322503728]], 'intermediate_steps': [{'step': 1, 'result': [[0.7], [0.3], [0.4]]}, {'step': 2, 'result': [[0.59], [0.44999999999999996], [0.49]]}, {'step': 3, 'result': [[0.552], [0.504], [0.518]]}, {'step': 4, 'result': [[0.539], [0.5226000000000001], [0.5274000000000001]]}, {'step': 5, 'result': [[0.53456], [0.52896], [0.5306000000000001]]}, {'step': 6, 'result': [[0.5330440000000001], [0.531132], [0.531692]]}, {'step': 7, 'result': [[0.5325264000000001], [0.5318736000000001], [0.5320648]]}, {'step': 8, 'result': [[0.53234968], [0.5321268], [0.5321920800000001]]}, {'step': 9, 'result': [[0.532289344], [0.532213248], [0.5322355360000001]]}, {'step': 10, 'result': [[0.532268744], [0.5322427632000001], [0.5322503728]]}], 'total_steps': 10, 'input_dimensions': {'matrix_p': [3, 3], 'vector_v': [3, 1]}}
+[2025-10-24 11:57:00] INFO in app: Respuesta: 200
+[2025-10-24 11:59:55] INFO in app: Nueva petición: POST /calcular
+[2025-10-24 11:59:55] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '5be2f5c5-575f-49b5-9db0-8586aa48ceb3', 'Host': 'localhost:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '158'}
+[2025-10-24 11:59:55] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 3}
+[2025-10-24 11:59:55] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-24 11:59:55] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 3}
+[2025-10-24 11:59:55] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-24 11:59:55] INFO in app: Vector V dimensiones: (4, 1)
+[2025-10-24 11:59:55] INFO in app: Número de pasos: 3
+[2025-10-24 11:59:55] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-24 11:59:55] DEBUG in app: Vector V:
+[[1.]
+ [0.]
+ [0.]
+ [0.]]
+[2025-10-24 11:59:55] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-24 11:59:55] DEBUG in app: Estado inicial:
+[[1.]
+ [0.]
+ [0.]
+ [0.]]
+[2025-10-24 11:59:55] INFO in app: --- Paso 1/3 ---
+[2025-10-24 11:59:55] DEBUG in app: Resultado paso 1:
+[[0.8]
+ [0.6]
+ [0.2]
+ [0. ]]
+[2025-10-24 11:59:55] INFO in app: --- Paso 2/3 ---
+[2025-10-24 11:59:55] DEBUG in app: Resultado paso 2:
+[[0.72]
+ [0.68]
+ [0.42]
+ [0.14]]
+[2025-10-24 11:59:55] INFO in app: --- Paso 3/3 ---
+[2025-10-24 11:59:55] DEBUG in app: Resultado paso 3:
+[[0.686]
+ [0.678]
+ [0.53 ]
+ [0.306]]
+[2025-10-24 11:59:55] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [[0.6860000000000002], [0.678], [0.53], [0.30600000000000005]], 'intermediate_steps': [{'step': 1, 'result': [[0.8], [0.6], [0.2], [0.0]]}, {'step': 2, 'result': [[0.7200000000000002], [0.6799999999999999], [0.42000000000000004], [0.14]]}, {'step': 3, 'result': [[0.6860000000000002], [0.678], [0.53], [0.30600000000000005]]}], 'total_steps': 3, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': [4, 1]}}
+[2025-10-24 11:59:55] INFO in app: Respuesta: 200
+[2025-10-24 14:00:55] INFO in app: ============================================================
+[2025-10-24 14:00:55] INFO in app: Aplicación iniciada
+[2025-10-24 14:00:55] INFO in app: ============================================================
+[2025-10-24 14:06:29] INFO in app: ============================================================
+[2025-10-24 14:06:29] INFO in app: Aplicación iniciada
+[2025-10-24 14:06:29] INFO in app: ============================================================
+[2025-10-24 14:06:31] INFO in app: ============================================================
+[2025-10-24 14:06:31] INFO in app: Aplicación iniciada
+[2025-10-24 14:06:31] INFO in app: ============================================================
+[2025-10-24 14:06:34] INFO in app: Nueva petición: POST /calcular
+[2025-10-24 14:06:34] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '6adab770-253d-4b11-84de-df386575b0ff', 'Host': 'localhost:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '158'}
+[2025-10-24 14:06:34] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 3}
+[2025-10-24 14:06:34] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-24 14:06:34] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 3}
+[2025-10-24 14:06:34] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-24 14:06:34] INFO in app: Vector V dimensiones: (4, 1)
+[2025-10-24 14:06:34] INFO in app: Número de pasos: 3
+[2025-10-24 14:06:34] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-24 14:06:34] DEBUG in app: Vector V:
+[[1.]
+ [0.]
+ [0.]
+ [0.]]
+[2025-10-24 14:06:34] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-24 14:06:34] DEBUG in app: Estado inicial:
+[[1.]
+ [0.]
+ [0.]
+ [0.]]
+[2025-10-24 14:06:34] INFO in app: 
+>>> Calculando paso 1/3 <<<
+[2025-10-24 14:06:34] INFO in app: 
+======================================================================
+PASO 1
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[[1.]
+ [0.]
+ [0.]
+ [0.]]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 1: [0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 2: [0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0]
+Fila 3: [0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.8 + 0.0 + 0.0 + 0.0] = 0.8000
+Fila 1: [0.6 + 0.0 + 0.0 + 0.0] = 0.6000
+Fila 2: [0.2 + 0.0 + 0.0 + 0.0] = 0.2000
+Fila 3: [0.0 + 0.0 + 0.0 + 0.0] = 0.0000
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.8, 0.6, 0.2, 0.0]
+
+[2025-10-24 14:06:34] INFO in app: 
+>>> Calculando paso 2/3 <<<
+[2025-10-24 14:06:34] INFO in app: 
+======================================================================
+PASO 2
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[[0.8]
+ [0.6]
+ [0.2]
+ [0. ]]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.8 + 0.1 × 0.6 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.8 + 0.3 × 0.6 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.8 + 0.3 × 0.6 + 0.4 × 0.2 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.8 + 0.1 × 0.6 + 0.4 × 0.2 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.6 + 0.1 + 0.0 + 0.0] = 0.7200
+Fila 1: [0.5 + 0.2 + 0.0 + 0.0] = 0.6800
+Fila 2: [0.2 + 0.2 + 0.1 + 0.0] = 0.4200
+Fila 3: [0.0 + 0.1 + 0.1 + 0.0] = 0.1400
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.7200000000000001, 0.6799999999999999, 0.42000000000000004, 0.14]
+
+[2025-10-24 14:06:34] INFO in app: 
+>>> Calculando paso 3/3 <<<
+[2025-10-24 14:06:34] INFO in app: 
+======================================================================
+PASO 3
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[[0.72]
+ [0.68]
+ [0.42]
+ [0.14]]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.7 + 0.1 × 0.4 + 0.0 × 0.1]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.7 + 0.1 × 0.4 + 0.0 × 0.1]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.7 + 0.4 × 0.4 + 0.1 × 0.1]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.7 + 0.4 × 0.4 + 0.5 × 0.1]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.6 + 0.1 + 0.0 + 0.0] = 0.6860
+Fila 1: [0.4 + 0.2 + 0.0 + 0.0] = 0.6780
+Fila 2: [0.1 + 0.2 + 0.2 + 0.0] = 0.5300
+Fila 3: [0.0 + 0.1 + 0.2 + 0.1] = 0.3060
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.686, 0.678, 0.53, 0.30600000000000005]
+
+[2025-10-24 14:06:34] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [[0.686], [0.678], [0.53], [0.30600000000000005]], 'intermediate_steps': [{'step': 1, 'input_vector': [0.8, 0.6, 0.2, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 1.0, 'product': 0.8, 'expression': '0.8 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 1.0, 'product': 0.6, 'expression': '0.6 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 1.0, 'product': 0.2, 'expression': '0.2 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 1.0, 'product': 0.0, 'expression': '0.0 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.8, 0.0, 0.0, 0.0], 'expression': '0.8 + 0.0 + 0.0 + 0.0', 'total': 0.8}, {'row': 1, 'terms': [0.6, 0.0, 0.0, 0.0], 'expression': '0.6 + 0.0 + 0.0 + 0.0', 'total': 0.6}, {'row': 2, 'terms': [0.2, 0.0, 0.0, 0.0], 'expression': '0.2 + 0.0 + 0.0 + 0.0', 'total': 0.2}, {'row': 3, 'terms': [0.0, 0.0, 0.0, 0.0], 'expression': '0.0 + 0.0 + 0.0 + 0.0', 'total': 0.0}], 'result': [0.8, 0.6, 0.2, 0.0]}, {'step': 2, 'input_vector': [0.8, 0.6, 0.2, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.8, 'product': 0.6400000000000001, 'expression': '0.8 × 0.8'}, {'matrix_value': 0.1, 'vector_value': 0.6, 'product': 0.06, 'expression': '0.1 × 0.6'}, {'matrix_value': 0.1, 'vector_value': 0.2, 'product': 0.020000000000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.8 + 0.1 × 0.6 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.8, 'product': 0.48, 'expression': '0.6 × 0.8'}, {'matrix_value': 0.3, 'vector_value': 0.6, 'product': 0.18, 'expression': '0.3 × 0.6'}, {'matrix_value': 0.1, 'vector_value': 0.2, 'product': 0.020000000000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.8 + 0.3 × 0.6 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.8, 'product': 0.16000000000000003, 'expression': '0.2 × 0.8'}, {'matrix_value': 0.3, 'vector_value': 0.6, 'product': 0.18, 'expression': '0.3 × 0.6'}, {'matrix_value': 0.4, 'vector_value': 0.2, 'product': 0.08000000000000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.8 + 0.3 × 0.6 + 0.4 × 0.2 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.8, 'product': 0.0, 'expression': '0.0 × 0.8'}, {'matrix_value': 0.1, 'vector_value': 0.6, 'product': 0.06, 'expression': '0.1 × 0.6'}, {'matrix_value': 0.4, 'vector_value': 0.2, 'product': 0.08000000000000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.8 + 0.1 × 0.6 + 0.4 × 0.2 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.6400000000000001, 0.06, 0.020000000000000004, 0.0], 'expression': '0.6 + 0.1 + 0.0 + 0.0', 'total': 0.7200000000000001}, {'row': 1, 'terms': [0.48, 0.18, 0.020000000000000004, 0.0], 'expression': '0.5 + 0.2 + 0.0 + 0.0', 'total': 0.6799999999999999}, {'row': 2, 'terms': [0.16000000000000003, 0.18, 0.08000000000000002, 0.0], 'expression': '0.2 + 0.2 + 0.1 + 0.0', 'total': 0.42000000000000004}, {'row': 3, 'terms': [0.0, 0.06, 0.08000000000000002, 0.0], 'expression': '0.0 + 0.1 + 0.1 + 0.0', 'total': 0.14}], 'result': [0.7200000000000001, 0.6799999999999999, 0.42000000000000004, 0.14]}, {'step': 3, 'input_vector': [0.7200000000000001, 0.6799999999999999, 0.42000000000000004, 0.14], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.7200000000000001, 'product': 0.5760000000000001, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.6799999999999999, 'product': 0.06799999999999999, 'expression': '0.1 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.42000000000000004, 'product': 0.04200000000000001, 'expression': '0.1 × 0.4'}, {'matrix_value': 0.0, 'vector_value': 0.14, 'product': 0.0, 'expression': '0.0 × 0.1'}], 'expression': '0.8 × 0.7 + 0.1 × 0.7 + 0.1 × 0.4 + 0.0 × 0.1'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.7200000000000001, 'product': 0.43200000000000005, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.6799999999999999, 'product': 0.204, 'expression': '0.3 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.42000000000000004, 'product': 0.04200000000000001, 'expression': '0.1 × 0.4'}, {'matrix_value': 0.0, 'vector_value': 0.14, 'product': 0.0, 'expression': '0.0 × 0.1'}], 'expression': '0.6 × 0.7 + 0.3 × 0.7 + 0.1 × 0.4 + 0.0 × 0.1'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.7200000000000001, 'product': 0.14400000000000002, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.6799999999999999, 'product': 0.204, 'expression': '0.3 × 0.7'}, {'matrix_value': 0.4, 'vector_value': 0.42000000000000004, 'product': 0.16800000000000004, 'expression': '0.4 × 0.4'}, {'matrix_value': 0.1, 'vector_value': 0.14, 'product': 0.014000000000000002, 'expression': '0.1 × 0.1'}], 'expression': '0.2 × 0.7 + 0.3 × 0.7 + 0.4 × 0.4 + 0.1 × 0.1'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.7200000000000001, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.6799999999999999, 'product': 0.06799999999999999, 'expression': '0.1 × 0.7'}, {'matrix_value': 0.4, 'vector_value': 0.42000000000000004, 'product': 0.16800000000000004, 'expression': '0.4 × 0.4'}, {'matrix_value': 0.5, 'vector_value': 0.14, 'product': 0.07, 'expression': '0.5 × 0.1'}], 'expression': '0.0 × 0.7 + 0.1 × 0.7 + 0.4 × 0.4 + 0.5 × 0.1'}], 'sums': [{'row': 0, 'terms': [0.5760000000000001, 0.06799999999999999, 0.04200000000000001, 0.0], 'expression': '0.6 + 0.1 + 0.0 + 0.0', 'total': 0.686}, {'row': 1, 'terms': [0.43200000000000005, 0.204, 0.04200000000000001, 0.0], 'expression': '0.4 + 0.2 + 0.0 + 0.0', 'total': 0.678}, {'row': 2, 'terms': [0.14400000000000002, 0.204, 0.16800000000000004, 0.014000000000000002], 'expression': '0.1 + 0.2 + 0.2 + 0.0', 'total': 0.53}, {'row': 3, 'terms': [0.0, 0.06799999999999999, 0.16800000000000004, 0.07], 'expression': '0.0 + 0.1 + 0.2 + 0.1', 'total': 0.30600000000000005}], 'result': [0.686, 0.678, 0.53, 0.30600000000000005]}], 'total_steps': 3, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': [4, 1]}}
+[2025-10-24 14:06:34] INFO in app: Respuesta: 200
+[2025-10-26 19:04:32] INFO in app: ============================================================
+[2025-10-26 19:04:32] INFO in app: Aplicación iniciada
+[2025-10-26 19:04:32] INFO in app: ============================================================
+[2025-10-26 19:04:34] INFO in app: ============================================================
+[2025-10-26 19:04:34] INFO in app: Aplicación iniciada
+[2025-10-26 19:04:34] INFO in app: ============================================================
+[2025-10-26 19:05:00] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:05:00] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': 'bb867f7c-e30c-4d9e-a96a-4a22c5699a0c', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:05:00] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:05:00] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-26 19:05:00] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:05:00] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:05:00] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:05:00] INFO in app: Número de pasos: 5
+[2025-10-26 19:05:00] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:05:00] DEBUG in app: Vector V:
+[1. 0. 0. 0.]
+[2025-10-26 19:05:00] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-26 19:05:00] DEBUG in app: Estado inicial:
+[1. 0. 0. 0.]
+[2025-10-26 19:05:00] INFO in app: 
+>>> Calculando paso 1/5 <<<
+[2025-10-26 19:05:00] ERROR in app: Error inesperado: invalid index to scalar variable.
+Traceback (most recent call last):
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 224, in calcular
+    detail = calcular_multiplicacion_detallada(matrix_p, result)
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 75, in calcular_multiplicacion_detallada
+    'vector_value': float(vector_v[j][0]),
+                          ~~~~~~~~~~~^^^
+IndexError: invalid index to scalar variable.
+[2025-10-26 19:05:00] INFO in app: Respuesta: 500
+[2025-10-26 19:06:32] INFO in app: ============================================================
+[2025-10-26 19:06:32] INFO in app: Aplicación iniciada
+[2025-10-26 19:06:32] INFO in app: ============================================================
+[2025-10-26 19:07:01] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:07:01] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '9652cf32-8360-442a-a8e6-721f4fecf308', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:07:01] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:07:01] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-26 19:07:01] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:07:01] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:07:01] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:07:01] INFO in app: Número de pasos: 5
+[2025-10-26 19:07:01] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:07:01] DEBUG in app: Vector V:
+[1. 0. 0. 0.]
+[2025-10-26 19:07:01] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-26 19:07:01] DEBUG in app: Estado inicial:
+[1. 0. 0. 0.]
+[2025-10-26 19:07:01] INFO in app: 
+>>> Calculando paso 1/5 <<<
+[2025-10-26 19:07:01] ERROR in app: Error inesperado: invalid index to scalar variable.
+Traceback (most recent call last):
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 224, in calcular
+    detail = calcular_multiplicacion_detallada(matrix_p, result)
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 75, in calcular_multiplicacion_detallada
+    'vector_value': float(vector_v[i][0]),
+                          ~~~~~~~~~~~^^^
+IndexError: invalid index to scalar variable.
+[2025-10-26 19:07:01] INFO in app: Respuesta: 500
+[2025-10-26 19:11:29] INFO in app: ============================================================
+[2025-10-26 19:11:29] INFO in app: Aplicación iniciada
+[2025-10-26 19:11:29] INFO in app: ============================================================
+[2025-10-26 19:11:30] INFO in app: ============================================================
+[2025-10-26 19:11:30] INFO in app: Aplicación iniciada
+[2025-10-26 19:11:30] INFO in app: ============================================================
+[2025-10-26 19:11:35] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:11:35] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '20947190-b587-49dc-a1e0-16bf19be4fe0', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:11:35] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:11:35] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-26 19:11:35] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:11:35] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:11:35] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:11:35] INFO in app: Número de pasos: 5
+[2025-10-26 19:11:35] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:11:35] DEBUG in app: Vector V:
+[1. 0. 0. 0.]
+[2025-10-26 19:11:35] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-26 19:11:35] DEBUG in app: Estado inicial:
+[1. 0. 0. 0.]
+[2025-10-26 19:11:35] INFO in app: 
+>>> Calculando paso 1/5 <<<
+[2025-10-26 19:11:35] ERROR in app: Error inesperado: invalid index to scalar variable.
+Traceback (most recent call last):
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 224, in calcular
+    detail = calcular_multiplicacion_detallada(matrix_p, result)
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 75, in calcular_multiplicacion_detallada
+    'vector_value': float(vector_v[j][0]),
+                          ~~~~~~~~~~~^^^
+IndexError: invalid index to scalar variable.
+[2025-10-26 19:11:35] INFO in app: Respuesta: 500
+[2025-10-26 19:13:05] INFO in app: ============================================================
+[2025-10-26 19:13:05] INFO in app: Aplicación iniciada
+[2025-10-26 19:13:05] INFO in app: ============================================================
+[2025-10-26 19:13:35] INFO in app: ============================================================
+[2025-10-26 19:13:35] INFO in app: Aplicación iniciada
+[2025-10-26 19:13:35] INFO in app: ============================================================
+[2025-10-26 19:13:44] INFO in app: ============================================================
+[2025-10-26 19:13:44] INFO in app: Aplicación iniciada
+[2025-10-26 19:13:44] INFO in app: ============================================================
+[2025-10-26 19:13:59] INFO in app: ============================================================
+[2025-10-26 19:13:59] INFO in app: Aplicación iniciada
+[2025-10-26 19:13:59] INFO in app: ============================================================
+[2025-10-26 19:14:04] INFO in app: ============================================================
+[2025-10-26 19:14:04] INFO in app: Aplicación iniciada
+[2025-10-26 19:14:04] INFO in app: ============================================================
+[2025-10-26 19:17:04] INFO in app: ============================================================
+[2025-10-26 19:17:04] INFO in app: Aplicación iniciada
+[2025-10-26 19:17:04] INFO in app: ============================================================
+[2025-10-26 19:17:05] INFO in app: ============================================================
+[2025-10-26 19:17:05] INFO in app: Aplicación iniciada
+[2025-10-26 19:17:05] INFO in app: ============================================================
+[2025-10-26 19:17:08] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:17:08] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': 'f2b2ee4f-b1a2-4f78-80bc-64e94daeda12', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:17:08] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:17:08] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-26 19:17:08] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:17:08] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:17:08] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:17:08] INFO in app: Número de pasos: 5
+[2025-10-26 19:17:08] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:17:08] DEBUG in app: Vector V:
+[1. 0. 0. 0.]
+[2025-10-26 19:17:08] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-26 19:17:08] DEBUG in app: Estado inicial:
+[1. 0. 0. 0.]
+[2025-10-26 19:17:08] INFO in app: 
+>>> Calculando paso 1/5 <<<
+[2025-10-26 19:17:08] ERROR in app: Error inesperado: list indices must be integers or slices, not str
+Traceback (most recent call last):
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 230, in calcular
+    log_text = formatear_paso_detallado(i+1, matrix_p, result, detail)
+  File "C:\Users\04dan\Dropbox\Mi PC (LAPTOP-35D3RKBD)\Desktop\Proyecto Algebra\backend-markov\app.py", line 124, in formatear_paso_detallado
+    log_text += f"Fila {op['row']}: [{op['expression']}]\n"
+                        ~~^^^^^^^
+TypeError: list indices must be integers or slices, not str
+[2025-10-26 19:17:08] INFO in app: Respuesta: 500
+[2025-10-26 19:17:24] INFO in app: ============================================================
+[2025-10-26 19:17:24] INFO in app: Aplicación iniciada
+[2025-10-26 19:17:24] INFO in app: ============================================================
+[2025-10-26 19:24:50] INFO in app: ============================================================
+[2025-10-26 19:24:50] INFO in app: Aplicación iniciada
+[2025-10-26 19:24:50] INFO in app: ============================================================
+[2025-10-26 19:24:52] INFO in app: ============================================================
+[2025-10-26 19:24:52] INFO in app: Aplicación iniciada
+[2025-10-26 19:24:52] INFO in app: ============================================================
+[2025-10-26 19:24:54] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:24:54] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': 'e8ffab00-88d0-4a7d-9cc7-b5b6385224d3', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:24:54] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:24:54] INFO in app: Iniciando cálculo de cadena de Markov
+[2025-10-26 19:24:54] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 5}
+[2025-10-26 19:24:54] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:24:54] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:24:54] INFO in app: Número de pasos: 5
+[2025-10-26 19:24:54] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:24:54] DEBUG in app: Vector V: [1. 0. 0. 0.]
+[2025-10-26 19:24:54] INFO in app: Iniciando multiplicaciones sucesivas P^n × v_0
+[2025-10-26 19:24:54] DEBUG in app: Vector inicial v_0: [1. 0. 0. 0.]
+[2025-10-26 19:24:54] INFO in app: 
+>>> Calculando paso 1/5: v_1 = P × v_0 <<<
+[2025-10-26 19:24:54] INFO in app: 
+======================================================================
+PASO 1
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  1.0000]
+  [  0.0000]
+  [  0.0000]
+  [  0.0000]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 1.0000 + 0.1000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000
+Fila 1: 0.6000 × 1.0000 + 0.3000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000
+Fila 2: 0.2000 × 1.0000 + 0.3000 × 0.0000 + 0.4000 × 0.0000 + 0.1000 × 0.0000
+Fila 3: 0.0000 × 1.0000 + 0.1000 × 0.0000 + 0.4000 × 0.0000 + 0.5000 × 0.0000
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.8000 + 0.0000 + 0.0000 + 0.0000 = 0.800000
+Fila 1: 0.6000 + 0.0000 + 0.0000 + 0.0000 = 0.600000
+Fila 2: 0.2000 + 0.0000 + 0.0000 + 0.0000 = 0.200000
+Fila 3: 0.0000 + 0.0000 + 0.0000 + 0.0000 = 0.000000
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.800000
+  v[1] = 0.600000
+  v[2] = 0.200000
+  v[3] = 0.000000
+
+Suma total (debe ser 1.0): 1.600000
+
+[2025-10-26 19:24:54] INFO in app: 
+>>> Calculando paso 2/5: v_2 = P × v_1 <<<
+[2025-10-26 19:24:54] INFO in app: 
+======================================================================
+PASO 2
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  0.8000]
+  [  0.6000]
+  [  0.2000]
+  [  0.0000]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 0.8000 + 0.1000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000
+Fila 1: 0.6000 × 0.8000 + 0.3000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000
+Fila 2: 0.2000 × 0.8000 + 0.3000 × 0.6000 + 0.4000 × 0.2000 + 0.1000 × 0.0000
+Fila 3: 0.0000 × 0.8000 + 0.1000 × 0.6000 + 0.4000 × 0.2000 + 0.5000 × 0.0000
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.6400 + 0.0600 + 0.0200 + 0.0000 = 0.720000
+Fila 1: 0.4800 + 0.1800 + 0.0200 + 0.0000 = 0.680000
+Fila 2: 0.1600 + 0.1800 + 0.0800 + 0.0000 = 0.420000
+Fila 3: 0.0000 + 0.0600 + 0.0800 + 0.0000 = 0.140000
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.720000
+  v[1] = 0.680000
+  v[2] = 0.420000
+  v[3] = 0.140000
+
+Suma total (debe ser 1.0): 1.960000
+
+[2025-10-26 19:24:54] INFO in app: 
+>>> Calculando paso 3/5: v_3 = P × v_2 <<<
+[2025-10-26 19:24:54] INFO in app: 
+======================================================================
+PASO 3
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  0.7200]
+  [  0.6800]
+  [  0.4200]
+  [  0.1400]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 0.7200 + 0.1000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400
+Fila 1: 0.6000 × 0.7200 + 0.3000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400
+Fila 2: 0.2000 × 0.7200 + 0.3000 × 0.6800 + 0.4000 × 0.4200 + 0.1000 × 0.1400
+Fila 3: 0.0000 × 0.7200 + 0.1000 × 0.6800 + 0.4000 × 0.4200 + 0.5000 × 0.1400
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.5760 + 0.0680 + 0.0420 + 0.0000 = 0.686000
+Fila 1: 0.4320 + 0.2040 + 0.0420 + 0.0000 = 0.678000
+Fila 2: 0.1440 + 0.2040 + 0.1680 + 0.0140 = 0.530000
+Fila 3: 0.0000 + 0.0680 + 0.1680 + 0.0700 = 0.306000
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.686000
+  v[1] = 0.678000
+  v[2] = 0.530000
+  v[3] = 0.306000
+
+Suma total (debe ser 1.0): 2.200000
+
+[2025-10-26 19:24:54] INFO in app: 
+>>> Calculando paso 4/5: v_4 = P × v_3 <<<
+[2025-10-26 19:24:54] INFO in app: 
+======================================================================
+PASO 4
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  0.6860]
+  [  0.6780]
+  [  0.5300]
+  [  0.3060]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 0.6860 + 0.1000 × 0.6780 + 0.1000 × 0.5300 + 0.0000 × 0.3060
+Fila 1: 0.6000 × 0.6860 + 0.3000 × 0.6780 + 0.1000 × 0.5300 + 0.0000 × 0.3060
+Fila 2: 0.2000 × 0.6860 + 0.3000 × 0.6780 + 0.4000 × 0.5300 + 0.1000 × 0.3060
+Fila 3: 0.0000 × 0.6860 + 0.1000 × 0.6780 + 0.4000 × 0.5300 + 0.5000 × 0.3060
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.5488 + 0.0678 + 0.0530 + 0.0000 = 0.669600
+Fila 1: 0.4116 + 0.2034 + 0.0530 + 0.0000 = 0.668000
+Fila 2: 0.1372 + 0.2034 + 0.2120 + 0.0306 = 0.583200
+Fila 3: 0.0000 + 0.0678 + 0.2120 + 0.1530 = 0.432800
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.669600
+  v[1] = 0.668000
+  v[2] = 0.583200
+  v[3] = 0.432800
+
+Suma total (debe ser 1.0): 2.353600
+
+[2025-10-26 19:24:54] INFO in app: 
+>>> Calculando paso 5/5: v_5 = P × v_4 <<<
+[2025-10-26 19:24:54] INFO in app: 
+======================================================================
+PASO 5
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  0.6696]
+  [  0.6680]
+  [  0.5832]
+  [  0.4328]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 0.6696 + 0.1000 × 0.6680 + 0.1000 × 0.5832 + 0.0000 × 0.4328
+Fila 1: 0.6000 × 0.6696 + 0.3000 × 0.6680 + 0.1000 × 0.5832 + 0.0000 × 0.4328
+Fila 2: 0.2000 × 0.6696 + 0.3000 × 0.6680 + 0.4000 × 0.5832 + 0.1000 × 0.4328
+Fila 3: 0.0000 × 0.6696 + 0.1000 × 0.6680 + 0.4000 × 0.5832 + 0.5000 × 0.4328
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.5357 + 0.0668 + 0.0583 + 0.0000 = 0.660800
+Fila 1: 0.4018 + 0.2004 + 0.0583 + 0.0000 = 0.660480
+Fila 2: 0.1339 + 0.2004 + 0.2333 + 0.0433 = 0.610880
+Fila 3: 0.0000 + 0.0668 + 0.2333 + 0.2164 = 0.516480
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.660800
+  v[1] = 0.660480
+  v[2] = 0.610880
+  v[3] = 0.516480
+
+Suma total (debe ser 1.0): 2.448640
+
+[2025-10-26 19:24:54] INFO in app: Cálculo completado exitosamente
+[2025-10-26 19:24:54] INFO in app: Vector final v_5: [0.6608  0.66048 0.61088 0.51648]
+[2025-10-26 19:24:54] INFO in app: Suma del vector final: 2.448640
+[2025-10-26 19:24:54] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [0.6608, 0.6604800000000001, 0.6108800000000001, 0.51648], 'intermediate_steps': [{'step': 1, 'input_vector': [1.0, 0.0, 0.0, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 1.0, 'product': 0.8, 'expression': '0.8000 × 1.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.8000 × 1.0000 + 0.1000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 1.0, 'product': 0.6, 'expression': '0.6000 × 1.0000'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.6000 × 1.0000 + 0.3000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 1.0, 'product': 0.2, 'expression': '0.2000 × 1.0000'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3000 × 0.0000'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}], 'expression': '0.2000 × 1.0000 + 0.3000 × 0.0000 + 0.4000 × 0.0000 + 0.1000 × 0.0000'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 1.0, 'product': 0.0, 'expression': '0.0000 × 1.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4000 × 0.0000'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5000 × 0.0000'}], 'expression': '0.0000 × 1.0000 + 0.1000 × 0.0000 + 0.4000 × 0.0000 + 0.5000 × 0.0000'}], 'sums': [{'row': 0, 'terms': [0.8, 0.0, 0.0, 0.0], 'expression': '0.8000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.8}, {'row': 1, 'terms': [0.6, 0.0, 0.0, 0.0], 'expression': '0.6000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.6}, {'row': 2, 'terms': [0.2, 0.0, 0.0, 0.0], 'expression': '0.2000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.2}, {'row': 3, 'terms': [0.0, 0.0, 0.0, 0.0], 'expression': '0.0000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.0}], 'result': [0.8, 0.6, 0.2, 0.0], 'result_sum': 1.6}, {'step': 2, 'input_vector': [0.8, 0.6, 0.2, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.8, 'product': 0.6400000000000001, 'expression': '0.8000 × 0.8000'}, {'matrix_value': 0.1, 'vector_value': 0.6, 'product': 0.06, 'expression': '0.1000 × 0.6000'}, {'matrix_value': 0.1, 'vector_value': 0.2, 'product': 0.020000000000000004, 'expression': '0.1000 × 0.2000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.8000 × 0.8000 + 0.1000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.8, 'product': 0.48, 'expression': '0.6000 × 0.8000'}, {'matrix_value': 0.3, 'vector_value': 0.6, 'product': 0.18, 'expression': '0.3000 × 0.6000'}, {'matrix_value': 0.1, 'vector_value': 0.2, 'product': 0.020000000000000004, 'expression': '0.1000 × 0.2000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.6000 × 0.8000 + 0.3000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.8, 'product': 0.16000000000000003, 'expression': '0.2000 × 0.8000'}, {'matrix_value': 0.3, 'vector_value': 0.6, 'product': 0.18, 'expression': '0.3000 × 0.6000'}, {'matrix_value': 0.4, 'vector_value': 0.2, 'product': 0.08000000000000002, 'expression': '0.4000 × 0.2000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}], 'expression': '0.2000 × 0.8000 + 0.3000 × 0.6000 + 0.4000 × 0.2000 + 0.1000 × 0.0000'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.8, 'product': 0.0, 'expression': '0.0000 × 0.8000'}, {'matrix_value': 0.1, 'vector_value': 0.6, 'product': 0.06, 'expression': '0.1000 × 0.6000'}, {'matrix_value': 0.4, 'vector_value': 0.2, 'product': 0.08000000000000002, 'expression': '0.4000 × 0.2000'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5000 × 0.0000'}], 'expression': '0.0000 × 0.8000 + 0.1000 × 0.6000 + 0.4000 × 0.2000 + 0.5000 × 0.0000'}], 'sums': [{'row': 0, 'terms': [0.6400000000000001, 0.06, 0.020000000000000004, 0.0], 'expression': '0.6400 + 0.0600 + 0.0200 + 0.0000', 'total': 0.7200000000000001}, {'row': 1, 'terms': [0.48, 0.18, 0.020000000000000004, 0.0], 'expression': '0.4800 + 0.1800 + 0.0200 + 0.0000', 'total': 0.6799999999999999}, {'row': 2, 'terms': [0.16000000000000003, 0.18, 0.08000000000000002, 0.0], 'expression': '0.1600 + 0.1800 + 0.0800 + 0.0000', 'total': 0.42000000000000004}, {'row': 3, 'terms': [0.0, 0.06, 0.08000000000000002, 0.0], 'expression': '0.0000 + 0.0600 + 0.0800 + 0.0000', 'total': 0.14}], 'result': [0.7200000000000001, 0.6799999999999999, 0.42000000000000004, 0.14], 'result_sum': 1.96}, {'step': 3, 'input_vector': [0.7200000000000001, 0.6799999999999999, 0.42000000000000004, 0.14], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.7200000000000001, 'product': 0.5760000000000001, 'expression': '0.8000 × 0.7200'}, {'matrix_value': 0.1, 'vector_value': 0.6799999999999999, 'product': 0.06799999999999999, 'expression': '0.1000 × 0.6800'}, {'matrix_value': 0.1, 'vector_value': 0.42000000000000004, 'product': 0.04200000000000001, 'expression': '0.1000 × 0.4200'}, {'matrix_value': 0.0, 'vector_value': 0.14, 'product': 0.0, 'expression': '0.0000 × 0.1400'}], 'expression': '0.8000 × 0.7200 + 0.1000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.7200000000000001, 'product': 0.43200000000000005, 'expression': '0.6000 × 0.7200'}, {'matrix_value': 0.3, 'vector_value': 0.6799999999999999, 'product': 0.204, 'expression': '0.3000 × 0.6800'}, {'matrix_value': 0.1, 'vector_value': 0.42000000000000004, 'product': 0.04200000000000001, 'expression': '0.1000 × 0.4200'}, {'matrix_value': 0.0, 'vector_value': 0.14, 'product': 0.0, 'expression': '0.0000 × 0.1400'}], 'expression': '0.6000 × 0.7200 + 0.3000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.7200000000000001, 'product': 0.14400000000000002, 'expression': '0.2000 × 0.7200'}, {'matrix_value': 0.3, 'vector_value': 0.6799999999999999, 'product': 0.204, 'expression': '0.3000 × 0.6800'}, {'matrix_value': 0.4, 'vector_value': 0.42000000000000004, 'product': 0.16800000000000004, 'expression': '0.4000 × 0.4200'}, {'matrix_value': 0.1, 'vector_value': 0.14, 'product': 0.014000000000000002, 'expression': '0.1000 × 0.1400'}], 'expression': '0.2000 × 0.7200 + 0.3000 × 0.6800 + 0.4000 × 0.4200 + 0.1000 × 0.1400'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.7200000000000001, 'product': 0.0, 'expression': '0.0000 × 0.7200'}, {'matrix_value': 0.1, 'vector_value': 0.6799999999999999, 'product': 0.06799999999999999, 'expression': '0.1000 × 0.6800'}, {'matrix_value': 0.4, 'vector_value': 0.42000000000000004, 'product': 0.16800000000000004, 'expression': '0.4000 × 0.4200'}, {'matrix_value': 0.5, 'vector_value': 0.14, 'product': 0.07, 'expression': '0.5000 × 0.1400'}], 'expression': '0.0000 × 0.7200 + 0.1000 × 0.6800 + 0.4000 × 0.4200 + 0.5000 × 0.1400'}], 'sums': [{'row': 0, 'terms': [0.5760000000000001, 0.06799999999999999, 0.04200000000000001, 0.0], 'expression': '0.5760 + 0.0680 + 0.0420 + 0.0000', 'total': 0.686}, {'row': 1, 'terms': [0.43200000000000005, 0.204, 0.04200000000000001, 0.0], 'expression': '0.4320 + 0.2040 + 0.0420 + 0.0000', 'total': 0.678}, {'row': 2, 'terms': [0.14400000000000002, 0.204, 0.16800000000000004, 0.014000000000000002], 'expression': '0.1440 + 0.2040 + 0.1680 + 0.0140', 'total': 0.53}, {'row': 3, 'terms': [0.0, 0.06799999999999999, 0.16800000000000004, 0.07], 'expression': '0.0000 + 0.0680 + 0.1680 + 0.0700', 'total': 0.30600000000000005}], 'result': [0.686, 0.678, 0.53, 0.30600000000000005], 'result_sum': 2.2}, {'step': 4, 'input_vector': [0.686, 0.678, 0.53, 0.30600000000000005], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.686, 'product': 0.5488000000000001, 'expression': '0.8000 × 0.6860'}, {'matrix_value': 0.1, 'vector_value': 0.678, 'product': 0.06780000000000001, 'expression': '0.1000 × 0.6780'}, {'matrix_value': 0.1, 'vector_value': 0.53, 'product': 0.053000000000000005, 'expression': '0.1000 × 0.5300'}, {'matrix_value': 0.0, 'vector_value': 0.30600000000000005, 'product': 0.0, 'expression': '0.0000 × 0.3060'}], 'expression': '0.8000 × 0.6860 + 0.1000 × 0.6780 + 0.1000 × 0.5300 + 0.0000 × 0.3060'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.686, 'product': 0.4116, 'expression': '0.6000 × 0.6860'}, {'matrix_value': 0.3, 'vector_value': 0.678, 'product': 0.2034, 'expression': '0.3000 × 0.6780'}, {'matrix_value': 0.1, 'vector_value': 0.53, 'product': 0.053000000000000005, 'expression': '0.1000 × 0.5300'}, {'matrix_value': 0.0, 'vector_value': 0.30600000000000005, 'product': 0.0, 'expression': '0.0000 × 0.3060'}], 'expression': '0.6000 × 0.6860 + 0.3000 × 0.6780 + 0.1000 × 0.5300 + 0.0000 × 0.3060'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.686, 'product': 0.13720000000000002, 'expression': '0.2000 × 0.6860'}, {'matrix_value': 0.3, 'vector_value': 0.678, 'product': 0.2034, 'expression': '0.3000 × 0.6780'}, {'matrix_value': 0.4, 'vector_value': 0.53, 'product': 0.21200000000000002, 'expression': '0.4000 × 0.5300'}, {'matrix_value': 0.1, 'vector_value': 0.30600000000000005, 'product': 0.030600000000000006, 'expression': '0.1000 × 0.3060'}], 'expression': '0.2000 × 0.6860 + 0.3000 × 0.6780 + 0.4000 × 0.5300 + 0.1000 × 0.3060'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.686, 'product': 0.0, 'expression': '0.0000 × 0.6860'}, {'matrix_value': 0.1, 'vector_value': 0.678, 'product': 0.06780000000000001, 'expression': '0.1000 × 0.6780'}, {'matrix_value': 0.4, 'vector_value': 0.53, 'product': 0.21200000000000002, 'expression': '0.4000 × 0.5300'}, {'matrix_value': 0.5, 'vector_value': 0.30600000000000005, 'product': 0.15300000000000002, 'expression': '0.5000 × 0.3060'}], 'expression': '0.0000 × 0.6860 + 0.1000 × 0.6780 + 0.4000 × 0.5300 + 0.5000 × 0.3060'}], 'sums': [{'row': 0, 'terms': [0.5488000000000001, 0.06780000000000001, 0.053000000000000005, 0.0], 'expression': '0.5488 + 0.0678 + 0.0530 + 0.0000', 'total': 0.6696000000000001}, {'row': 1, 'terms': [0.4116, 0.2034, 0.053000000000000005, 0.0], 'expression': '0.4116 + 0.2034 + 0.0530 + 0.0000', 'total': 0.668}, {'row': 2, 'terms': [0.13720000000000002, 0.2034, 0.21200000000000002, 0.030600000000000006], 'expression': '0.1372 + 0.2034 + 0.2120 + 0.0306', 'total': 0.5832}, {'row': 3, 'terms': [0.0, 0.06780000000000001, 0.21200000000000002, 0.15300000000000002], 'expression': '0.0000 + 0.0678 + 0.2120 + 0.1530', 'total': 0.4328000000000001}], 'result': [0.6696000000000001, 0.668, 0.5832, 0.4328000000000001], 'result_sum': 2.3536}, {'step': 5, 'input_vector': [0.6696000000000001, 0.668, 0.5832, 0.4328000000000001], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6696000000000001, 'product': 0.53568, 'expression': '0.8000 × 0.6696'}, {'matrix_value': 0.1, 'vector_value': 0.668, 'product': 0.06680000000000001, 'expression': '0.1000 × 0.6680'}, {'matrix_value': 0.1, 'vector_value': 0.5832, 'product': 0.05832000000000001, 'expression': '0.1000 × 0.5832'}, {'matrix_value': 0.0, 'vector_value': 0.4328000000000001, 'product': 0.0, 'expression': '0.0000 × 0.4328'}], 'expression': '0.8000 × 0.6696 + 0.1000 × 0.6680 + 0.1000 × 0.5832 + 0.0000 × 0.4328'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6696000000000001, 'product': 0.40176000000000006, 'expression': '0.6000 × 0.6696'}, {'matrix_value': 0.3, 'vector_value': 0.668, 'product': 0.2004, 'expression': '0.3000 × 0.6680'}, {'matrix_value': 0.1, 'vector_value': 0.5832, 'product': 0.05832000000000001, 'expression': '0.1000 × 0.5832'}, {'matrix_value': 0.0, 'vector_value': 0.4328000000000001, 'product': 0.0, 'expression': '0.0000 × 0.4328'}], 'expression': '0.6000 × 0.6696 + 0.3000 × 0.6680 + 0.1000 × 0.5832 + 0.0000 × 0.4328'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6696000000000001, 'product': 0.13392, 'expression': '0.2000 × 0.6696'}, {'matrix_value': 0.3, 'vector_value': 0.668, 'product': 0.2004, 'expression': '0.3000 × 0.6680'}, {'matrix_value': 0.4, 'vector_value': 0.5832, 'product': 0.23328000000000004, 'expression': '0.4000 × 0.5832'}, {'matrix_value': 0.1, 'vector_value': 0.4328000000000001, 'product': 0.04328000000000001, 'expression': '0.1000 × 0.4328'}], 'expression': '0.2000 × 0.6696 + 0.3000 × 0.6680 + 0.4000 × 0.5832 + 0.1000 × 0.4328'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6696000000000001, 'product': 0.0, 'expression': '0.0000 × 0.6696'}, {'matrix_value': 0.1, 'vector_value': 0.668, 'product': 0.06680000000000001, 'expression': '0.1000 × 0.6680'}, {'matrix_value': 0.4, 'vector_value': 0.5832, 'product': 0.23328000000000004, 'expression': '0.4000 × 0.5832'}, {'matrix_value': 0.5, 'vector_value': 0.4328000000000001, 'product': 0.21640000000000004, 'expression': '0.5000 × 0.4328'}], 'expression': '0.0000 × 0.6696 + 0.1000 × 0.6680 + 0.4000 × 0.5832 + 0.5000 × 0.4328'}], 'sums': [{'row': 0, 'terms': [0.53568, 0.06680000000000001, 0.05832000000000001, 0.0], 'expression': '0.5357 + 0.0668 + 0.0583 + 0.0000', 'total': 0.6608}, {'row': 1, 'terms': [0.40176000000000006, 0.2004, 0.05832000000000001, 0.0], 'expression': '0.4018 + 0.2004 + 0.0583 + 0.0000', 'total': 0.6604800000000001}, {'row': 2, 'terms': [0.13392, 0.2004, 0.23328000000000004, 0.04328000000000001], 'expression': '0.1339 + 0.2004 + 0.2333 + 0.0433', 'total': 0.6108800000000001}, {'row': 3, 'terms': [0.0, 0.06680000000000001, 0.23328000000000004, 0.21640000000000004], 'expression': '0.0000 + 0.0668 + 0.2333 + 0.2164', 'total': 0.51648}], 'result': [0.6608, 0.6604800000000001, 0.6108800000000001, 0.51648], 'result_sum': 2.44864}], 'total_steps': 5, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': 4}}
+[2025-10-26 19:24:54] INFO in app: Respuesta: 200
+[2025-10-26 19:25:05] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:25:05] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '9d14e020-0ba8-4e13-add0-502e61cd8c69', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:25:05] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 3}
+[2025-10-26 19:25:05] INFO in app: Iniciando cálculo de cadena de Markov
+[2025-10-26 19:25:05] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 3}
+[2025-10-26 19:25:05] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:25:05] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:25:05] INFO in app: Número de pasos: 3
+[2025-10-26 19:25:05] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:25:05] DEBUG in app: Vector V: [1. 0. 0. 0.]
+[2025-10-26 19:25:05] INFO in app: Iniciando multiplicaciones sucesivas P^n × v_0
+[2025-10-26 19:25:05] DEBUG in app: Vector inicial v_0: [1. 0. 0. 0.]
+[2025-10-26 19:25:05] INFO in app: 
+>>> Calculando paso 1/3: v_1 = P × v_0 <<<
+[2025-10-26 19:25:05] INFO in app: 
+======================================================================
+PASO 1
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  1.0000]
+  [  0.0000]
+  [  0.0000]
+  [  0.0000]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 1.0000 + 0.1000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000
+Fila 1: 0.6000 × 1.0000 + 0.3000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000
+Fila 2: 0.2000 × 1.0000 + 0.3000 × 0.0000 + 0.4000 × 0.0000 + 0.1000 × 0.0000
+Fila 3: 0.0000 × 1.0000 + 0.1000 × 0.0000 + 0.4000 × 0.0000 + 0.5000 × 0.0000
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.8000 + 0.0000 + 0.0000 + 0.0000 = 0.800000
+Fila 1: 0.6000 + 0.0000 + 0.0000 + 0.0000 = 0.600000
+Fila 2: 0.2000 + 0.0000 + 0.0000 + 0.0000 = 0.200000
+Fila 3: 0.0000 + 0.0000 + 0.0000 + 0.0000 = 0.000000
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.800000
+  v[1] = 0.600000
+  v[2] = 0.200000
+  v[3] = 0.000000
+
+Suma total (debe ser 1.0): 1.600000
+
+[2025-10-26 19:25:05] INFO in app: 
+>>> Calculando paso 2/3: v_2 = P × v_1 <<<
+[2025-10-26 19:25:05] INFO in app: 
+======================================================================
+PASO 2
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  0.8000]
+  [  0.6000]
+  [  0.2000]
+  [  0.0000]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 0.8000 + 0.1000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000
+Fila 1: 0.6000 × 0.8000 + 0.3000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000
+Fila 2: 0.2000 × 0.8000 + 0.3000 × 0.6000 + 0.4000 × 0.2000 + 0.1000 × 0.0000
+Fila 3: 0.0000 × 0.8000 + 0.1000 × 0.6000 + 0.4000 × 0.2000 + 0.5000 × 0.0000
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.6400 + 0.0600 + 0.0200 + 0.0000 = 0.720000
+Fila 1: 0.4800 + 0.1800 + 0.0200 + 0.0000 = 0.680000
+Fila 2: 0.1600 + 0.1800 + 0.0800 + 0.0000 = 0.420000
+Fila 3: 0.0000 + 0.0600 + 0.0800 + 0.0000 = 0.140000
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.720000
+  v[1] = 0.680000
+  v[2] = 0.420000
+  v[3] = 0.140000
+
+Suma total (debe ser 1.0): 1.960000
+
+[2025-10-26 19:25:05] INFO in app: 
+>>> Calculando paso 3/3: v_3 = P × v_2 <<<
+[2025-10-26 19:25:05] INFO in app: 
+======================================================================
+PASO 3
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  0.7200]
+  [  0.6800]
+  [  0.4200]
+  [  0.1400]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 0.7200 + 0.1000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400
+Fila 1: 0.6000 × 0.7200 + 0.3000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400
+Fila 2: 0.2000 × 0.7200 + 0.3000 × 0.6800 + 0.4000 × 0.4200 + 0.1000 × 0.1400
+Fila 3: 0.0000 × 0.7200 + 0.1000 × 0.6800 + 0.4000 × 0.4200 + 0.5000 × 0.1400
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.5760 + 0.0680 + 0.0420 + 0.0000 = 0.686000
+Fila 1: 0.4320 + 0.2040 + 0.0420 + 0.0000 = 0.678000
+Fila 2: 0.1440 + 0.2040 + 0.1680 + 0.0140 = 0.530000
+Fila 3: 0.0000 + 0.0680 + 0.1680 + 0.0700 = 0.306000
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.686000
+  v[1] = 0.678000
+  v[2] = 0.530000
+  v[3] = 0.306000
+
+Suma total (debe ser 1.0): 2.200000
+
+[2025-10-26 19:25:05] INFO in app: Cálculo completado exitosamente
+[2025-10-26 19:25:05] INFO in app: Vector final v_3: [0.686 0.678 0.53  0.306]
+[2025-10-26 19:25:05] INFO in app: Suma del vector final: 2.200000
+[2025-10-26 19:25:05] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [0.686, 0.678, 0.53, 0.30600000000000005], 'intermediate_steps': [{'step': 1, 'input_vector': [1.0, 0.0, 0.0, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 1.0, 'product': 0.8, 'expression': '0.8000 × 1.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.8000 × 1.0000 + 0.1000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 1.0, 'product': 0.6, 'expression': '0.6000 × 1.0000'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.6000 × 1.0000 + 0.3000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 1.0, 'product': 0.2, 'expression': '0.2000 × 1.0000'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3000 × 0.0000'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}], 'expression': '0.2000 × 1.0000 + 0.3000 × 0.0000 + 0.4000 × 0.0000 + 0.1000 × 0.0000'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 1.0, 'product': 0.0, 'expression': '0.0000 × 1.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4000 × 0.0000'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5000 × 0.0000'}], 'expression': '0.0000 × 1.0000 + 0.1000 × 0.0000 + 0.4000 × 0.0000 + 0.5000 × 0.0000'}], 'sums': [{'row': 0, 'terms': [0.8, 0.0, 0.0, 0.0], 'expression': '0.8000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.8}, {'row': 1, 'terms': [0.6, 0.0, 0.0, 0.0], 'expression': '0.6000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.6}, {'row': 2, 'terms': [0.2, 0.0, 0.0, 0.0], 'expression': '0.2000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.2}, {'row': 3, 'terms': [0.0, 0.0, 0.0, 0.0], 'expression': '0.0000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.0}], 'result': [0.8, 0.6, 0.2, 0.0], 'result_sum': 1.6}, {'step': 2, 'input_vector': [0.8, 0.6, 0.2, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.8, 'product': 0.6400000000000001, 'expression': '0.8000 × 0.8000'}, {'matrix_value': 0.1, 'vector_value': 0.6, 'product': 0.06, 'expression': '0.1000 × 0.6000'}, {'matrix_value': 0.1, 'vector_value': 0.2, 'product': 0.020000000000000004, 'expression': '0.1000 × 0.2000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.8000 × 0.8000 + 0.1000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.8, 'product': 0.48, 'expression': '0.6000 × 0.8000'}, {'matrix_value': 0.3, 'vector_value': 0.6, 'product': 0.18, 'expression': '0.3000 × 0.6000'}, {'matrix_value': 0.1, 'vector_value': 0.2, 'product': 0.020000000000000004, 'expression': '0.1000 × 0.2000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.6000 × 0.8000 + 0.3000 × 0.6000 + 0.1000 × 0.2000 + 0.0000 × 0.0000'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.8, 'product': 0.16000000000000003, 'expression': '0.2000 × 0.8000'}, {'matrix_value': 0.3, 'vector_value': 0.6, 'product': 0.18, 'expression': '0.3000 × 0.6000'}, {'matrix_value': 0.4, 'vector_value': 0.2, 'product': 0.08000000000000002, 'expression': '0.4000 × 0.2000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}], 'expression': '0.2000 × 0.8000 + 0.3000 × 0.6000 + 0.4000 × 0.2000 + 0.1000 × 0.0000'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.8, 'product': 0.0, 'expression': '0.0000 × 0.8000'}, {'matrix_value': 0.1, 'vector_value': 0.6, 'product': 0.06, 'expression': '0.1000 × 0.6000'}, {'matrix_value': 0.4, 'vector_value': 0.2, 'product': 0.08000000000000002, 'expression': '0.4000 × 0.2000'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5000 × 0.0000'}], 'expression': '0.0000 × 0.8000 + 0.1000 × 0.6000 + 0.4000 × 0.2000 + 0.5000 × 0.0000'}], 'sums': [{'row': 0, 'terms': [0.6400000000000001, 0.06, 0.020000000000000004, 0.0], 'expression': '0.6400 + 0.0600 + 0.0200 + 0.0000', 'total': 0.7200000000000001}, {'row': 1, 'terms': [0.48, 0.18, 0.020000000000000004, 0.0], 'expression': '0.4800 + 0.1800 + 0.0200 + 0.0000', 'total': 0.6799999999999999}, {'row': 2, 'terms': [0.16000000000000003, 0.18, 0.08000000000000002, 0.0], 'expression': '0.1600 + 0.1800 + 0.0800 + 0.0000', 'total': 0.42000000000000004}, {'row': 3, 'terms': [0.0, 0.06, 0.08000000000000002, 0.0], 'expression': '0.0000 + 0.0600 + 0.0800 + 0.0000', 'total': 0.14}], 'result': [0.7200000000000001, 0.6799999999999999, 0.42000000000000004, 0.14], 'result_sum': 1.96}, {'step': 3, 'input_vector': [0.7200000000000001, 0.6799999999999999, 0.42000000000000004, 0.14], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.7200000000000001, 'product': 0.5760000000000001, 'expression': '0.8000 × 0.7200'}, {'matrix_value': 0.1, 'vector_value': 0.6799999999999999, 'product': 0.06799999999999999, 'expression': '0.1000 × 0.6800'}, {'matrix_value': 0.1, 'vector_value': 0.42000000000000004, 'product': 0.04200000000000001, 'expression': '0.1000 × 0.4200'}, {'matrix_value': 0.0, 'vector_value': 0.14, 'product': 0.0, 'expression': '0.0000 × 0.1400'}], 'expression': '0.8000 × 0.7200 + 0.1000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.7200000000000001, 'product': 0.43200000000000005, 'expression': '0.6000 × 0.7200'}, {'matrix_value': 0.3, 'vector_value': 0.6799999999999999, 'product': 0.204, 'expression': '0.3000 × 0.6800'}, {'matrix_value': 0.1, 'vector_value': 0.42000000000000004, 'product': 0.04200000000000001, 'expression': '0.1000 × 0.4200'}, {'matrix_value': 0.0, 'vector_value': 0.14, 'product': 0.0, 'expression': '0.0000 × 0.1400'}], 'expression': '0.6000 × 0.7200 + 0.3000 × 0.6800 + 0.1000 × 0.4200 + 0.0000 × 0.1400'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.7200000000000001, 'product': 0.14400000000000002, 'expression': '0.2000 × 0.7200'}, {'matrix_value': 0.3, 'vector_value': 0.6799999999999999, 'product': 0.204, 'expression': '0.3000 × 0.6800'}, {'matrix_value': 0.4, 'vector_value': 0.42000000000000004, 'product': 0.16800000000000004, 'expression': '0.4000 × 0.4200'}, {'matrix_value': 0.1, 'vector_value': 0.14, 'product': 0.014000000000000002, 'expression': '0.1000 × 0.1400'}], 'expression': '0.2000 × 0.7200 + 0.3000 × 0.6800 + 0.4000 × 0.4200 + 0.1000 × 0.1400'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.7200000000000001, 'product': 0.0, 'expression': '0.0000 × 0.7200'}, {'matrix_value': 0.1, 'vector_value': 0.6799999999999999, 'product': 0.06799999999999999, 'expression': '0.1000 × 0.6800'}, {'matrix_value': 0.4, 'vector_value': 0.42000000000000004, 'product': 0.16800000000000004, 'expression': '0.4000 × 0.4200'}, {'matrix_value': 0.5, 'vector_value': 0.14, 'product': 0.07, 'expression': '0.5000 × 0.1400'}], 'expression': '0.0000 × 0.7200 + 0.1000 × 0.6800 + 0.4000 × 0.4200 + 0.5000 × 0.1400'}], 'sums': [{'row': 0, 'terms': [0.5760000000000001, 0.06799999999999999, 0.04200000000000001, 0.0], 'expression': '0.5760 + 0.0680 + 0.0420 + 0.0000', 'total': 0.686}, {'row': 1, 'terms': [0.43200000000000005, 0.204, 0.04200000000000001, 0.0], 'expression': '0.4320 + 0.2040 + 0.0420 + 0.0000', 'total': 0.678}, {'row': 2, 'terms': [0.14400000000000002, 0.204, 0.16800000000000004, 0.014000000000000002], 'expression': '0.1440 + 0.2040 + 0.1680 + 0.0140', 'total': 0.53}, {'row': 3, 'terms': [0.0, 0.06799999999999999, 0.16800000000000004, 0.07], 'expression': '0.0000 + 0.0680 + 0.1680 + 0.0700', 'total': 0.30600000000000005}], 'result': [0.686, 0.678, 0.53, 0.30600000000000005], 'result_sum': 2.2}], 'total_steps': 3, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': 4}}
+[2025-10-26 19:25:05] INFO in app: Respuesta: 200
+[2025-10-26 19:25:17] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:25:17] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': 'a08b4520-70ff-4db3-a4e2-8ace5c6d62aa', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:25:17] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 1}
+[2025-10-26 19:25:17] INFO in app: Iniciando cálculo de cadena de Markov
+[2025-10-26 19:25:17] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 1}
+[2025-10-26 19:25:17] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:25:17] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:25:17] INFO in app: Número de pasos: 1
+[2025-10-26 19:25:17] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:25:17] DEBUG in app: Vector V: [1. 0. 0. 0.]
+[2025-10-26 19:25:17] INFO in app: Iniciando multiplicaciones sucesivas P^n × v_0
+[2025-10-26 19:25:17] DEBUG in app: Vector inicial v_0: [1. 0. 0. 0.]
+[2025-10-26 19:25:17] INFO in app: 
+>>> Calculando paso 1/1: v_1 = P × v_0 <<<
+[2025-10-26 19:25:17] INFO in app: 
+======================================================================
+PASO 1
+======================================================================
+
+Matriz P:
+  [  0.8000   0.1000   0.1000   0.0000]
+  [  0.6000   0.3000   0.1000   0.0000]
+  [  0.2000   0.3000   0.4000   0.1000]
+  [  0.0000   0.1000   0.4000   0.5000]
+
+Vector v (columna):
+  [  1.0000]
+  [  0.0000]
+  [  0.0000]
+  [  0.0000]
+
+1. MULTIPLICACIÓN P × v (fila por columna):
+----------------------------------------------------------------------
+Fila 0: 0.8000 × 1.0000 + 0.1000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000
+Fila 1: 0.6000 × 1.0000 + 0.3000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000
+Fila 2: 0.2000 × 1.0000 + 0.3000 × 0.0000 + 0.4000 × 0.0000 + 0.1000 × 0.0000
+Fila 3: 0.0000 × 1.0000 + 0.1000 × 0.0000 + 0.4000 × 0.0000 + 0.5000 × 0.0000
+
+2. SUMANDO PRODUCTOS:
+----------------------------------------------------------------------
+Fila 0: 0.8000 + 0.0000 + 0.0000 + 0.0000 = 0.800000
+Fila 1: 0.6000 + 0.0000 + 0.0000 + 0.0000 = 0.600000
+Fila 2: 0.2000 + 0.0000 + 0.0000 + 0.0000 = 0.200000
+Fila 3: 0.0000 + 0.0000 + 0.0000 + 0.0000 = 0.000000
+
+3. RESULTADO (nuevo vector de distribución):
+----------------------------------------------------------------------
+  v[0] = 0.800000
+  v[1] = 0.600000
+  v[2] = 0.200000
+  v[3] = 0.000000
+
+Suma total (debe ser 1.0): 1.600000
+
+[2025-10-26 19:25:17] INFO in app: Cálculo completado exitosamente
+[2025-10-26 19:25:17] INFO in app: Vector final v_1: [0.8 0.6 0.2 0. ]
+[2025-10-26 19:25:17] INFO in app: Suma del vector final: 1.600000
+[2025-10-26 19:25:17] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [0.8, 0.6, 0.2, 0.0], 'intermediate_steps': [{'step': 1, 'input_vector': [1.0, 0.0, 0.0, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 1.0, 'product': 0.8, 'expression': '0.8000 × 1.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.8000 × 1.0000 + 0.1000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 1.0, 'product': 0.6, 'expression': '0.6000 × 1.0000'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0000 × 0.0000'}], 'expression': '0.6000 × 1.0000 + 0.3000 × 0.0000 + 0.1000 × 0.0000 + 0.0000 × 0.0000'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 1.0, 'product': 0.2, 'expression': '0.2000 × 1.0000'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3000 × 0.0000'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4000 × 0.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}], 'expression': '0.2000 × 1.0000 + 0.3000 × 0.0000 + 0.4000 × 0.0000 + 0.1000 × 0.0000'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 1.0, 'product': 0.0, 'expression': '0.0000 × 1.0000'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1000 × 0.0000'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4000 × 0.0000'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5000 × 0.0000'}], 'expression': '0.0000 × 1.0000 + 0.1000 × 0.0000 + 0.4000 × 0.0000 + 0.5000 × 0.0000'}], 'sums': [{'row': 0, 'terms': [0.8, 0.0, 0.0, 0.0], 'expression': '0.8000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.8}, {'row': 1, 'terms': [0.6, 0.0, 0.0, 0.0], 'expression': '0.6000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.6}, {'row': 2, 'terms': [0.2, 0.0, 0.0, 0.0], 'expression': '0.2000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.2}, {'row': 3, 'terms': [0.0, 0.0, 0.0, 0.0], 'expression': '0.0000 + 0.0000 + 0.0000 + 0.0000', 'total': 0.0}], 'result': [0.8, 0.6, 0.2, 0.0], 'result_sum': 1.6}], 'total_steps': 1, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': 4}}
+[2025-10-26 19:25:17] INFO in app: Respuesta: 200
+[2025-10-26 19:30:54] INFO in app: ============================================================
+[2025-10-26 19:30:54] INFO in app: Aplicación iniciada
+[2025-10-26 19:30:54] INFO in app: ============================================================
+[2025-10-26 19:30:55] INFO in app: ============================================================
+[2025-10-26 19:30:55] INFO in app: Aplicación iniciada
+[2025-10-26 19:30:55] INFO in app: ============================================================
+[2025-10-26 19:30:58] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:30:58] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '434ec837-abbc-44af-a2b1-42bf3f61a107', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:30:58] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 1}
+[2025-10-26 19:30:58] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-26 19:30:58] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 1}
+[2025-10-26 19:30:58] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:30:58] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:30:58] INFO in app: Número de pasos: 1
+[2025-10-26 19:30:58] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:30:58] DEBUG in app: Vector V:
+[1. 0. 0. 0.]
+[2025-10-26 19:30:58] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-26 19:30:58] DEBUG in app: Estado inicial:
+[1. 0. 0. 0.]
+[2025-10-26 19:30:58] INFO in app: 
+>>> Calculando paso 1/1 <<<
+[2025-10-26 19:30:58] INFO in app: 
+======================================================================
+PASO 1
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[1. 0. 0. 0.]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 1: [0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 2: [0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0]
+Fila 3: [0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.8 + 0.0 + 0.0 + 0.0] = 0.8000
+Fila 1: [0.6 + 0.0 + 0.0 + 0.0] = 0.6000
+Fila 2: [0.2 + 0.0 + 0.0 + 0.0] = 0.2000
+Fila 3: [0.0 + 0.0 + 0.0 + 0.0] = 0.0000
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.8, 0.6, 0.2, 0.0]
+
+[2025-10-26 19:30:58] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [0.8, 0.1, 0.1, 0.0], 'intermediate_steps': [{'step': 1, 'input_vector': [1.0, 0.0, 0.0, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 1.0, 'product': 0.8, 'expression': '0.8 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 1.0, 'product': 0.6, 'expression': '0.6 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 1.0, 'product': 0.2, 'expression': '0.2 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 1.0, 'product': 0.0, 'expression': '0.0 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.8, 0.0, 0.0, 0.0], 'expression': '0.8 + 0.0 + 0.0 + 0.0', 'total': 0.8}, {'row': 1, 'terms': [0.6, 0.0, 0.0, 0.0], 'expression': '0.6 + 0.0 + 0.0 + 0.0', 'total': 0.6}, {'row': 2, 'terms': [0.2, 0.0, 0.0, 0.0], 'expression': '0.2 + 0.0 + 0.0 + 0.0', 'total': 0.2}, {'row': 3, 'terms': [0.0, 0.0, 0.0, 0.0], 'expression': '0.0 + 0.0 + 0.0 + 0.0', 'total': 0.0}], 'result': [0.8, 0.6, 0.2, 0.0]}], 'total_steps': 1, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': [4]}}
+[2025-10-26 19:30:58] INFO in app: Respuesta: 200
+[2025-10-26 19:31:10] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:31:10] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': 'a1c836da-5aab-4bbc-a0ec-9cda717f9df4', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '158'}
+[2025-10-26 19:31:10] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 10}
+[2025-10-26 19:31:10] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-26 19:31:10] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 10}
+[2025-10-26 19:31:10] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:31:10] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:31:10] INFO in app: Número de pasos: 10
+[2025-10-26 19:31:10] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:31:10] DEBUG in app: Vector V:
+[1. 0. 0. 0.]
+[2025-10-26 19:31:10] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-26 19:31:10] DEBUG in app: Estado inicial:
+[1. 0. 0. 0.]
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 1/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 1
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[1. 0. 0. 0.]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 1: [0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 2: [0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0]
+Fila 3: [0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.8 + 0.0 + 0.0 + 0.0] = 0.8000
+Fila 1: [0.6 + 0.0 + 0.0 + 0.0] = 0.6000
+Fila 2: [0.2 + 0.0 + 0.0 + 0.0] = 0.2000
+Fila 3: [0.0 + 0.0 + 0.0 + 0.0] = 0.0000
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.8, 0.6, 0.2, 0.0]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 2/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 2
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.8 0.1 0.1 0. ]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.8 + 0.1 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.8 + 0.3 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.8 + 0.3 × 0.1 + 0.4 × 0.1 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.8 + 0.1 × 0.1 + 0.4 × 0.1 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.6 + 0.0 + 0.0 + 0.0] = 0.6600
+Fila 1: [0.5 + 0.0 + 0.0 + 0.0] = 0.5200
+Fila 2: [0.2 + 0.0 + 0.0 + 0.0] = 0.2300
+Fila 3: [0.0 + 0.0 + 0.0 + 0.0] = 0.0500
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.6600000000000001, 0.52, 0.23000000000000004, 0.05000000000000001]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 3/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 3
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.72 0.14 0.13 0.01]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.1 + 0.4 × 0.1 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.1 + 0.4 × 0.1 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.6 + 0.0 + 0.0 + 0.0] = 0.6030
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4870
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2390
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0710
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.6030000000000002, 0.4870000000000001, 0.23900000000000007, 0.07100000000000002]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 4/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 4
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.686 0.154 0.142 0.018]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.1 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.1 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.5 + 0.0 + 0.0 + 0.0] = 0.5784
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4720
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2420
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0812
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.5784000000000001, 0.4720000000000001, 0.24200000000000008, 0.08120000000000002]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 5/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 5
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.6696 0.1592 0.148  0.0232]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.1 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.1 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.5 + 0.0 + 0.0 + 0.0] = 0.5664
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4643
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2432
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0867
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.5664000000000001, 0.4643200000000001, 0.24320000000000008, 0.08672000000000003]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 6/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 6
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.6608  0.16144 0.15136 0.0264 ]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.5 + 0.0 + 0.0 + 0.0] = 0.5599
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4600
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2438
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0899
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.5599200000000001, 0.4600480000000001, 0.24377600000000005, 0.08988800000000002]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 7/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 7
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.655776 0.16256  0.153328 0.028336]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.5 + 0.0 + 0.0 + 0.0] = 0.5562
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4576
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2441
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0918
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.5562096000000001, 0.4575664000000001, 0.24408800000000005, 0.09175520000000004]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 8/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 8
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.6528224 0.1631776 0.1544992 0.0295008]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.5 + 0.0 + 0.0 + 0.0] = 0.5540
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4561
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2443
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0929
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.5540256000000001, 0.45609664000000005, 0.24426752000000007, 0.09286784000000003]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 9/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 9
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.65106432 0.16353536 0.1552     0.03020032]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.5 + 0.0 + 0.0 + 0.0] = 0.5527
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4552
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2444
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0935
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.5527249920000001, 0.4552192000000001, 0.24437350400000007, 0.09353369600000003]
+
+[2025-10-26 19:31:10] INFO in app: 
+>>> Calculando paso 10/10 <<<
+[2025-10-26 19:31:10] INFO in app: 
+======================================================================
+PASO 10
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[0.65001267 0.16374707 0.1556201  0.03062016]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 1: [0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0]
+Fila 2: [0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0]
+Fila 3: [0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.5 + 0.0 + 0.0 + 0.0] = 0.5519
+Fila 1: [0.4 + 0.0 + 0.0 + 0.0] = 0.4547
+Fila 2: [0.1 + 0.0 + 0.1 + 0.0] = 0.2444
+Fila 3: [0.0 + 0.0 + 0.1 + 0.0] = 0.0939
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.5519468544000002, 0.4546937344000001, 0.2444367104000001, 0.09393282560000003]
+
+[2025-10-26 19:31:10] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [0.6493824000000002, 0.16387343360000006, 0.15587207680000006, 0.03087208960000001], 'intermediate_steps': [{'step': 1, 'input_vector': [1.0, 0.0, 0.0, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 1.0, 'product': 0.8, 'expression': '0.8 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 1.0, 'product': 0.6, 'expression': '0.6 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 1.0, 'product': 0.2, 'expression': '0.2 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 1.0, 'product': 0.0, 'expression': '0.0 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.8, 0.0, 0.0, 0.0], 'expression': '0.8 + 0.0 + 0.0 + 0.0', 'total': 0.8}, {'row': 1, 'terms': [0.6, 0.0, 0.0, 0.0], 'expression': '0.6 + 0.0 + 0.0 + 0.0', 'total': 0.6}, {'row': 2, 'terms': [0.2, 0.0, 0.0, 0.0], 'expression': '0.2 + 0.0 + 0.0 + 0.0', 'total': 0.2}, {'row': 3, 'terms': [0.0, 0.0, 0.0, 0.0], 'expression': '0.0 + 0.0 + 0.0 + 0.0', 'total': 0.0}], 'result': [0.8, 0.6, 0.2, 0.0]}, {'step': 2, 'input_vector': [0.8, 0.1, 0.1, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.8, 'product': 0.6400000000000001, 'expression': '0.8 × 0.8'}, {'matrix_value': 0.1, 'vector_value': 0.1, 'product': 0.010000000000000002, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.1, 'product': 0.010000000000000002, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.8 + 0.1 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.8, 'product': 0.48, 'expression': '0.6 × 0.8'}, {'matrix_value': 0.3, 'vector_value': 0.1, 'product': 0.03, 'expression': '0.3 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.1, 'product': 0.010000000000000002, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.8 + 0.3 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.8, 'product': 0.16000000000000003, 'expression': '0.2 × 0.8'}, {'matrix_value': 0.3, 'vector_value': 0.1, 'product': 0.03, 'expression': '0.3 × 0.1'}, {'matrix_value': 0.4, 'vector_value': 0.1, 'product': 0.04000000000000001, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.8 + 0.3 × 0.1 + 0.4 × 0.1 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.8, 'product': 0.0, 'expression': '0.0 × 0.8'}, {'matrix_value': 0.1, 'vector_value': 0.1, 'product': 0.010000000000000002, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.4, 'vector_value': 0.1, 'product': 0.04000000000000001, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.8 + 0.1 × 0.1 + 0.4 × 0.1 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.6400000000000001, 0.010000000000000002, 0.010000000000000002, 0.0], 'expression': '0.6 + 0.0 + 0.0 + 0.0', 'total': 0.6600000000000001}, {'row': 1, 'terms': [0.48, 0.03, 0.010000000000000002, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.52}, {'row': 2, 'terms': [0.16000000000000003, 0.03, 0.04000000000000001, 0.0], 'expression': '0.2 + 0.0 + 0.0 + 0.0', 'total': 0.23000000000000004}, {'row': 3, 'terms': [0.0, 0.010000000000000002, 0.04000000000000001, 0.0], 'expression': '0.0 + 0.0 + 0.0 + 0.0', 'total': 0.05000000000000001}], 'result': [0.6600000000000001, 0.52, 0.23000000000000004, 0.05000000000000001]}, {'step': 3, 'input_vector': [0.7200000000000002, 0.14, 0.13000000000000003, 0.010000000000000002], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.7200000000000002, 'product': 0.5760000000000002, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.14, 'product': 0.014000000000000002, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.13000000000000003, 'product': 0.013000000000000005, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.010000000000000002, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.7200000000000002, 'product': 0.4320000000000001, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.14, 'product': 0.042, 'expression': '0.3 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.13000000000000003, 'product': 0.013000000000000005, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.010000000000000002, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.1 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.7200000000000002, 'product': 0.14400000000000004, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.14, 'product': 0.042, 'expression': '0.3 × 0.1'}, {'matrix_value': 0.4, 'vector_value': 0.13000000000000003, 'product': 0.05200000000000002, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.010000000000000002, 'product': 0.0010000000000000002, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.1 + 0.4 × 0.1 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.7200000000000002, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.14, 'product': 0.014000000000000002, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.4, 'vector_value': 0.13000000000000003, 'product': 0.05200000000000002, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.5, 'vector_value': 0.010000000000000002, 'product': 0.005000000000000001, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.1 + 0.4 × 0.1 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5760000000000002, 0.014000000000000002, 0.013000000000000005, 0.0], 'expression': '0.6 + 0.0 + 0.0 + 0.0', 'total': 0.6030000000000002}, {'row': 1, 'terms': [0.4320000000000001, 0.042, 0.013000000000000005, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.4870000000000001}, {'row': 2, 'terms': [0.14400000000000004, 0.042, 0.05200000000000002, 0.0010000000000000002], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.23900000000000007}, {'row': 3, 'terms': [0.0, 0.014000000000000002, 0.05200000000000002, 0.005000000000000001], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.07100000000000002}], 'result': [0.6030000000000002, 0.4870000000000001, 0.23900000000000007, 0.07100000000000002]}, {'step': 4, 'input_vector': [0.6860000000000002, 0.15400000000000003, 0.14200000000000004, 0.018000000000000006], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6860000000000002, 'product': 0.5488000000000002, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.15400000000000003, 'product': 0.015400000000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.14200000000000004, 'product': 0.014200000000000004, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.018000000000000006, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6860000000000002, 'product': 0.4116000000000001, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.15400000000000003, 'product': 0.046200000000000005, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.14200000000000004, 'product': 0.014200000000000004, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.018000000000000006, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6860000000000002, 'product': 0.13720000000000004, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.15400000000000003, 'product': 0.046200000000000005, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.14200000000000004, 'product': 0.05680000000000002, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.018000000000000006, 'product': 0.0018000000000000006, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.1 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6860000000000002, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.15400000000000003, 'product': 0.015400000000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.14200000000000004, 'product': 0.05680000000000002, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.5, 'vector_value': 0.018000000000000006, 'product': 0.009000000000000003, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.1 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5488000000000002, 0.015400000000000004, 0.014200000000000004, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.5784000000000001}, {'row': 1, 'terms': [0.4116000000000001, 0.046200000000000005, 0.014200000000000004, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.4720000000000001}, {'row': 2, 'terms': [0.13720000000000004, 0.046200000000000005, 0.05680000000000002, 0.0018000000000000006], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.24200000000000008}, {'row': 3, 'terms': [0.0, 0.015400000000000004, 0.05680000000000002, 0.009000000000000003], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.08120000000000002}], 'result': [0.5784000000000001, 0.4720000000000001, 0.24200000000000008, 0.08120000000000002]}, {'step': 5, 'input_vector': [0.6696000000000002, 0.15920000000000004, 0.14800000000000005, 0.023200000000000005], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6696000000000002, 'product': 0.5356800000000002, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.15920000000000004, 'product': 0.015920000000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.14800000000000005, 'product': 0.014800000000000006, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.023200000000000005, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6696000000000002, 'product': 0.4017600000000001, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.15920000000000004, 'product': 0.04776000000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.14800000000000005, 'product': 0.014800000000000006, 'expression': '0.1 × 0.1'}, {'matrix_value': 0.0, 'vector_value': 0.023200000000000005, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.1 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6696000000000002, 'product': 0.13392000000000004, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.15920000000000004, 'product': 0.04776000000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.14800000000000005, 'product': 0.05920000000000002, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.1, 'vector_value': 0.023200000000000005, 'product': 0.0023200000000000004, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.1 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6696000000000002, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.15920000000000004, 'product': 0.015920000000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.14800000000000005, 'product': 0.05920000000000002, 'expression': '0.4 × 0.1'}, {'matrix_value': 0.5, 'vector_value': 0.023200000000000005, 'product': 0.011600000000000003, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.1 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5356800000000002, 0.015920000000000004, 0.014800000000000006, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.5664000000000001}, {'row': 1, 'terms': [0.4017600000000001, 0.04776000000000001, 0.014800000000000006, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.4643200000000001}, {'row': 2, 'terms': [0.13392000000000004, 0.04776000000000001, 0.05920000000000002, 0.0023200000000000004], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.24320000000000008}, {'row': 3, 'terms': [0.0, 0.015920000000000004, 0.05920000000000002, 0.011600000000000003], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.08672000000000003}], 'result': [0.5664000000000001, 0.4643200000000001, 0.24320000000000008, 0.08672000000000003]}, {'step': 6, 'input_vector': [0.6608000000000002, 0.16144000000000003, 0.15136000000000005, 0.026400000000000007], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6608000000000002, 'product': 0.5286400000000001, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16144000000000003, 'product': 0.016144000000000002, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15136000000000005, 'product': 0.015136000000000005, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.026400000000000007, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6608000000000002, 'product': 0.3964800000000001, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16144000000000003, 'product': 0.04843200000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15136000000000005, 'product': 0.015136000000000005, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.026400000000000007, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6608000000000002, 'product': 0.13216000000000003, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16144000000000003, 'product': 0.04843200000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15136000000000005, 'product': 0.06054400000000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.026400000000000007, 'product': 0.002640000000000001, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6608000000000002, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16144000000000003, 'product': 0.016144000000000002, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15136000000000005, 'product': 0.06054400000000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.5, 'vector_value': 0.026400000000000007, 'product': 0.013200000000000003, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5286400000000001, 0.016144000000000002, 0.015136000000000005, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.5599200000000001}, {'row': 1, 'terms': [0.3964800000000001, 0.04843200000000001, 0.015136000000000005, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.4600480000000001}, {'row': 2, 'terms': [0.13216000000000003, 0.04843200000000001, 0.06054400000000002, 0.002640000000000001], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.24377600000000005}, {'row': 3, 'terms': [0.0, 0.016144000000000002, 0.06054400000000002, 0.013200000000000003], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.08988800000000002}], 'result': [0.5599200000000001, 0.4600480000000001, 0.24377600000000005, 0.08988800000000002]}, {'step': 7, 'input_vector': [0.6557760000000001, 0.16256000000000004, 0.15332800000000005, 0.028336000000000007], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6557760000000001, 'product': 0.5246208000000001, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16256000000000004, 'product': 0.016256000000000003, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15332800000000005, 'product': 0.015332800000000006, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.028336000000000007, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6557760000000001, 'product': 0.3934656000000001, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16256000000000004, 'product': 0.04876800000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15332800000000005, 'product': 0.015332800000000006, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.028336000000000007, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6557760000000001, 'product': 0.13115520000000003, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16256000000000004, 'product': 0.04876800000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15332800000000005, 'product': 0.06133120000000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.028336000000000007, 'product': 0.002833600000000001, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6557760000000001, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16256000000000004, 'product': 0.016256000000000003, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15332800000000005, 'product': 0.06133120000000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.5, 'vector_value': 0.028336000000000007, 'product': 0.014168000000000004, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5246208000000001, 0.016256000000000003, 0.015332800000000006, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.5562096000000001}, {'row': 1, 'terms': [0.3934656000000001, 0.04876800000000001, 0.015332800000000006, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.4575664000000001}, {'row': 2, 'terms': [0.13115520000000003, 0.04876800000000001, 0.06133120000000002, 0.002833600000000001], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.24408800000000005}, {'row': 3, 'terms': [0.0, 0.016256000000000003, 0.06133120000000002, 0.014168000000000004], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.09175520000000004}], 'result': [0.5562096000000001, 0.4575664000000001, 0.24408800000000005, 0.09175520000000004]}, {'step': 8, 'input_vector': [0.6528224000000001, 0.16317760000000003, 0.15449920000000006, 0.029500800000000008], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6528224000000001, 'product': 0.5222579200000002, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16317760000000003, 'product': 0.016317760000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15449920000000006, 'product': 0.015449920000000006, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.029500800000000008, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6528224000000001, 'product': 0.39169344000000006, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16317760000000003, 'product': 0.04895328000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15449920000000006, 'product': 0.015449920000000006, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.029500800000000008, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6528224000000001, 'product': 0.13056448000000004, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16317760000000003, 'product': 0.04895328000000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15449920000000006, 'product': 0.061799680000000023, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.029500800000000008, 'product': 0.0029500800000000008, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6528224000000001, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16317760000000003, 'product': 0.016317760000000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15449920000000006, 'product': 0.061799680000000023, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.5, 'vector_value': 0.029500800000000008, 'product': 0.014750400000000004, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5222579200000002, 0.016317760000000004, 0.015449920000000006, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.5540256000000001}, {'row': 1, 'terms': [0.39169344000000006, 0.04895328000000001, 0.015449920000000006, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.45609664000000005}, {'row': 2, 'terms': [0.13056448000000004, 0.04895328000000001, 0.061799680000000023, 0.0029500800000000008], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.24426752000000007}, {'row': 3, 'terms': [0.0, 0.016317760000000004, 0.061799680000000023, 0.014750400000000004], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.09286784000000003}], 'result': [0.5540256000000001, 0.45609664000000005, 0.24426752000000007, 0.09286784000000003]}, {'step': 9, 'input_vector': [0.6510643200000001, 0.16353536000000005, 0.15520000000000006, 0.03020032000000001], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6510643200000001, 'product': 0.5208514560000002, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16353536000000005, 'product': 0.016353536000000005, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15520000000000006, 'product': 0.015520000000000006, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.03020032000000001, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6510643200000001, 'product': 0.39063859200000006, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16353536000000005, 'product': 0.04906060800000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15520000000000006, 'product': 0.015520000000000006, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.03020032000000001, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6510643200000001, 'product': 0.13021286400000004, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16353536000000005, 'product': 0.04906060800000001, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15520000000000006, 'product': 0.062080000000000024, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.03020032000000001, 'product': 0.003020032000000001, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6510643200000001, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16353536000000005, 'product': 0.016353536000000005, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15520000000000006, 'product': 0.062080000000000024, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.5, 'vector_value': 0.03020032000000001, 'product': 0.015100160000000005, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5208514560000002, 0.016353536000000005, 0.015520000000000006, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.5527249920000001}, {'row': 1, 'terms': [0.39063859200000006, 0.04906060800000001, 0.015520000000000006, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.4552192000000001}, {'row': 2, 'terms': [0.13021286400000004, 0.04906060800000001, 0.062080000000000024, 0.003020032000000001], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.24437350400000007}, {'row': 3, 'terms': [0.0, 0.016353536000000005, 0.062080000000000024, 0.015100160000000005], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.09353369600000003}], 'result': [0.5527249920000001, 0.4552192000000001, 0.24437350400000007, 0.09353369600000003]}, {'step': 10, 'input_vector': [0.6500126720000002, 0.16374707200000005, 0.15562009600000004, 0.03062016000000001], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 0.6500126720000002, 'product': 0.5200101376000003, 'expression': '0.8 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16374707200000005, 'product': 0.016374707200000005, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15562009600000004, 'product': 0.015562009600000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.03062016000000001, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 0.7 + 0.1 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 0.6500126720000002, 'product': 0.3900076032000001, 'expression': '0.6 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16374707200000005, 'product': 0.049124121600000015, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.15562009600000004, 'product': 0.015562009600000004, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.0, 'vector_value': 0.03062016000000001, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 0.7 + 0.3 × 0.2 + 0.1 × 0.2 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 0.6500126720000002, 'product': 0.13000253440000006, 'expression': '0.2 × 0.7'}, {'matrix_value': 0.3, 'vector_value': 0.16374707200000005, 'product': 0.049124121600000015, 'expression': '0.3 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15562009600000004, 'product': 0.06224803840000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.1, 'vector_value': 0.03062016000000001, 'product': 0.003062016000000001, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 0.7 + 0.3 × 0.2 + 0.4 × 0.2 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 0.6500126720000002, 'product': 0.0, 'expression': '0.0 × 0.7'}, {'matrix_value': 0.1, 'vector_value': 0.16374707200000005, 'product': 0.016374707200000005, 'expression': '0.1 × 0.2'}, {'matrix_value': 0.4, 'vector_value': 0.15562009600000004, 'product': 0.06224803840000002, 'expression': '0.4 × 0.2'}, {'matrix_value': 0.5, 'vector_value': 0.03062016000000001, 'product': 0.015310080000000005, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 0.7 + 0.1 × 0.2 + 0.4 × 0.2 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.5200101376000003, 0.016374707200000005, 0.015562009600000004, 0.0], 'expression': '0.5 + 0.0 + 0.0 + 0.0', 'total': 0.5519468544000002}, {'row': 1, 'terms': [0.3900076032000001, 0.049124121600000015, 0.015562009600000004, 0.0], 'expression': '0.4 + 0.0 + 0.0 + 0.0', 'total': 0.4546937344000001}, {'row': 2, 'terms': [0.13000253440000006, 0.049124121600000015, 0.06224803840000002, 0.003062016000000001], 'expression': '0.1 + 0.0 + 0.1 + 0.0', 'total': 0.2444367104000001}, {'row': 3, 'terms': [0.0, 0.016374707200000005, 0.06224803840000002, 0.015310080000000005], 'expression': '0.0 + 0.0 + 0.1 + 0.0', 'total': 0.09393282560000003}], 'result': [0.5519468544000002, 0.4546937344000001, 0.2444367104000001, 0.09393282560000003]}], 'total_steps': 10, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': [4]}}
+[2025-10-26 19:31:10] INFO in app: Respuesta: 200
+[2025-10-26 19:34:05] INFO in app: Nueva petición: POST /calcular
+[2025-10-26 19:34:05] DEBUG in app: Headers: {'Content-Type': 'application/json', 'User-Agent': 'PostmanRuntime/7.39.1', 'Accept': '*/*', 'Cache-Control': 'no-cache', 'Postman-Token': '316d3516-5e88-4025-b761-5050e81cb387', 'Host': '127.0.0.1:5000', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'keep-alive', 'Content-Length': '157'}
+[2025-10-26 19:34:05] DEBUG in app: Body JSON: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 1}
+[2025-10-26 19:34:05] INFO in app: Iniciando cálculo de multiplicaciones
+[2025-10-26 19:34:05] DEBUG in app: Datos recibidos: {'matrix_p': [[0.8, 0.1, 0.1, 0.0], [0.6, 0.3, 0.1, 0], [0.2, 0.3, 0.4, 0.1], [0.0, 0.1, 0.4, 0.5]], 'vector_v': [1, 0, 0, 0], 'steps': 1}
+[2025-10-26 19:34:05] INFO in app: Matriz P dimensiones: (4, 4)
+[2025-10-26 19:34:05] INFO in app: Vector V dimensiones: (4,)
+[2025-10-26 19:34:05] INFO in app: Número de pasos: 1
+[2025-10-26 19:34:05] DEBUG in app: Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+[2025-10-26 19:34:05] DEBUG in app: Vector V:
+[1. 0. 0. 0.]
+[2025-10-26 19:34:05] INFO in app: Iniciando multiplicaciones sucesivas
+[2025-10-26 19:34:05] DEBUG in app: Estado inicial:
+[1. 0. 0. 0.]
+[2025-10-26 19:34:05] INFO in app: 
+>>> Calculando paso 1/1 <<<
+[2025-10-26 19:34:05] INFO in app: 
+======================================================================
+PASO 1
+======================================================================
+
+Matriz P:
+[[0.8 0.1 0.1 0. ]
+ [0.6 0.3 0.1 0. ]
+ [0.2 0.3 0.4 0.1]
+ [0.  0.1 0.4 0.5]]
+
+Vector V:
+[1. 0. 0. 0.]
+
+1. MULTIPLICACIÓN FILA × COLUMNA:
+----------------------------------------------------------------------
+Fila 0: [0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 1: [0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0]
+Fila 2: [0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0]
+Fila 3: [0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0]
+
+2. OPERANDO (PRODUCTOS):
+----------------------------------------------------------------------
+Fila 0: [0.8 + 0.0 + 0.0 + 0.0] = 0.8000
+Fila 1: [0.6 + 0.0 + 0.0 + 0.0] = 0.6000
+Fila 2: [0.2 + 0.0 + 0.0 + 0.0] = 0.2000
+Fila 3: [0.0 + 0.0 + 0.0 + 0.0] = 0.0000
+
+3. RESULTADO:
+----------------------------------------------------------------------
+[0.8, 0.6, 0.2, 0.0]
+
+[2025-10-26 19:34:05] DEBUG in app: Respuesta generada: {'success': True, 'final_result': [0.8, 0.1, 0.1, 0.0], 'intermediate_steps': [{'step': 1, 'input_vector': [1.0, 0.0, 0.0, 0.0], 'operations': [{'row': 0, 'multiplications': [{'matrix_value': 0.8, 'vector_value': 1.0, 'product': 0.8, 'expression': '0.8 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.8 × 1.0 + 0.1 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 1, 'multiplications': [{'matrix_value': 0.6, 'vector_value': 1.0, 'product': 0.6, 'expression': '0.6 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.0, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.0 × 0.0'}], 'expression': '0.6 × 1.0 + 0.3 × 0.0 + 0.1 × 0.0 + 0.0 × 0.0'}, {'row': 2, 'multiplications': [{'matrix_value': 0.2, 'vector_value': 1.0, 'product': 0.2, 'expression': '0.2 × 1.0'}, {'matrix_value': 0.3, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.3 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}], 'expression': '0.2 × 1.0 + 0.3 × 0.0 + 0.4 × 0.0 + 0.1 × 0.0'}, {'row': 3, 'multiplications': [{'matrix_value': 0.0, 'vector_value': 1.0, 'product': 0.0, 'expression': '0.0 × 1.0'}, {'matrix_value': 0.1, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.1 × 0.0'}, {'matrix_value': 0.4, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.4 × 0.0'}, {'matrix_value': 0.5, 'vector_value': 0.0, 'product': 0.0, 'expression': '0.5 × 0.0'}], 'expression': '0.0 × 1.0 + 0.1 × 0.0 + 0.4 × 0.0 + 0.5 × 0.0'}], 'sums': [{'row': 0, 'terms': [0.8, 0.0, 0.0, 0.0], 'expression': '0.8 + 0.0 + 0.0 + 0.0', 'total': 0.8}, {'row': 1, 'terms': [0.6, 0.0, 0.0, 0.0], 'expression': '0.6 + 0.0 + 0.0 + 0.0', 'total': 0.6}, {'row': 2, 'terms': [0.2, 0.0, 0.0, 0.0], 'expression': '0.2 + 0.0 + 0.0 + 0.0', 'total': 0.2}, {'row': 3, 'terms': [0.0, 0.0, 0.0, 0.0], 'expression': '0.0 + 0.0 + 0.0 + 0.0', 'total': 0.0}], 'result': [0.8, 0.6, 0.2, 0.0]}], 'total_steps': 1, 'input_dimensions': {'matrix_p': [4, 4], 'vector_v': [4]}}
+[2025-10-26 19:34:05] INFO in app: Respuesta: 200
+[2025-12-15 15:11:57] INFO in app: ============================================================
+[2025-12-15 15:11:57] INFO in app: Aplicación iniciada
+[2025-12-15 15:11:57] INFO in app: ============================================================
+[2025-12-15 15:11:57] INFO in app: Iniciando servidor Flask en modo DEBUG
+[2025-12-15 15:11:57] INFO in app: Puerto: 5000
+[2025-12-15 15:11:57] INFO in app: Host: 0.0.0.0
+[2025-12-15 15:11:58] INFO in app: ============================================================
+[2025-12-15 15:11:58] INFO in app: Aplicación iniciada
+[2025-12-15 15:11:58] INFO in app: ============================================================
+[2025-12-15 15:11:58] INFO in app: Iniciando servidor Flask en modo DEBUG
+[2025-12-15 15:11:58] INFO in app: Puerto: 5000
+[2025-12-15 15:11:58] INFO in app: Host: 0.0.0.0
